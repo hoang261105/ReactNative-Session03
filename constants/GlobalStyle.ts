@@ -1,0 +1,33 @@
+import { StyleSheet } from "react-native";
+
+export const COLORS = {
+  primary: "#2196F3",
+  secondary: "#4CAF50",
+  text: "#333",
+  background: "#fff",
+  error: "#f44336",
+};
+
+export const FONT_SIZES = {
+  small: 12,
+  medium: 16,
+  large: 20,
+  title: 24,
+};
+
+export const SPACING = {
+  sm: 8,
+  md: 16,
+  lg: 24,
+};
+
+export const CONTAINER_STYLES = StyleSheet.create({
+  default: {
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
+    backgroundColor: COLORS.background,
+    padding: SPACING.md,
+  },
+});
+
